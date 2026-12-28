@@ -1,0 +1,8 @@
+# Anything in .github/workflows requires platform-team approval
+.github/workflows/   @FM-996
+
+# Anything touching auth requires the security team
+/src/auth/           @FM-996
+
+# Migrations are highest-risk
+/migrations/         @FM-996
